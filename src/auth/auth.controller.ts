@@ -18,8 +18,7 @@ export class AuthController {
     @Post("signup")
     async signup(@Body() body: SignUpDTO)
     {
-        await this.authService.signup(body);
+        return await this.authService.signup(body);
 
-        return (body);
     }
 }

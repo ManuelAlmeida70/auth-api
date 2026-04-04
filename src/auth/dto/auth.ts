@@ -1,11 +1,11 @@
-export class SignInDTO
+export class SignUpDTO
 {
     name: string;
     email: string;
     password: string;
 }
 
-export class SignUpDTO
+export class SignInDTO
 {
     email: string;
     password: string;
